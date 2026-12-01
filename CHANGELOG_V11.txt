@@ -1,0 +1,1 @@
+Updated categories, added HYDO GEL with two original photos, Chinese heading line break, and address-based Google Maps section. Fixed filtered carousel navigation.
